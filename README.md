@@ -2,7 +2,7 @@
 
 One n8n node a day, with a simple real-world workflow you can import and try right away.
 
-Shared as part of my journey as an **n8n Ambassador in Hyderabad**.
+I enjoy solving real-world business problems and learning alongside the community. As an official **n8n Ambassador**, I started this series to share simple, practical workflows anyone can import, explore, and build on.
 
 ## How to use
 
