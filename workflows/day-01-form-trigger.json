@@ -8,134 +8,87 @@
         "width": 1104,
         "color": 7
       },
-      "id": "d1a00001-0001-4000-8000-000000000001",
+      "id": "6960f55e-fdb4-406e-b4b8-f34fce47a231",
       "name": "Title band",
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        0,
-        0
+        -416,
+        -192
       ]
     },
     {
       "parameters": {
-        "content": "## 21 Important Nodes in n8n",
+        "content": "\n## 21 Important Nodes in n8n\n",
         "height": 80,
-        "width": 384,
-        "color": 2
+        "width": 368
       },
-      "id": "d1a00001-0001-4000-8000-000000000007",
-      "name": "Series banner",
+      "id": "63e365f2-7e14-4778-a3fa-acc55fd54414",
+      "name": "Sticky Note",
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        360,
-        16
+        -48,
+        -176
       ]
     },
     {
       "parameters": {
-        "content": "Submit this form to see the single item that arrives in n8n.",
-        "height": 112,
-        "width": 288,
+        "content": "## Why use the Form Trigger?\n\n- Collect data without building a website\n- Starts the workflow on every submission\n- Each submission arrives as one clean item\n- Use it for registrations, leads and feedback",
+        "height": 144,
+        "width": 336,
         "color": 5
       },
-      "id": "d1a00001-0001-4000-8000-000000000002",
+      "id": "4c2eb958-4966-4e6f-a93f-e24a1beb05b0",
       "name": "Demo note",
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        48,
-        336
+        -368,
+        128
       ]
     },
     {
       "parameters": {
-        "content": "Captures a workshop inquiry and appends one row to Google Sheets.",
-        "height": 112,
-        "width": 608,
+        "content": "## Workshop enquiry → Google Sheets\n\n- Captures name, email and topic\n- Adds each enquiry as a new row\n- No copy-paste, no missed enquiries",
+        "height": 128,
+        "width": 480,
         "color": 4
       },
-      "id": "d1a00001-0001-4000-8000-000000000003",
+      "id": "be1cc6e7-7eac-46d1-a7e0-f05f35e3bd23",
       "name": "Workflow note",
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        448,
-        336
+        112,
+        128
       ]
     },
     {
       "parameters": {
-        "authentication": "none",
-        "formTitle": "Workshop Inquiry Form",
-        "formDescription": "Have a question about our upcoming workshop? Share your details below.",
+        "formTitle": "Demo Form",
+        "formDescription": "This is n8n form node",
         "formFields": {
           "values": [
             {
-              "fieldLabel": "Name",
-              "fieldName": "name",
-              "fieldType": "text",
-              "placeholder": "e.g. Aarav Sharma",
-              "requiredField": true
-            },
-            {
-              "fieldLabel": "Email",
-              "fieldName": "email",
-              "fieldType": "email",
-              "placeholder": "e.g. aarav.sharma@example.com",
-              "requiredField": true
-            },
-            {
-              "fieldLabel": "Topic",
-              "fieldName": "topic",
-              "fieldType": "dropdown",
-              "fieldOptions": {
-                "values": [
-                  {
-                    "option": "n8n Basics"
-                  },
-                  {
-                    "option": "Google Sheets Automation"
-                  },
-                  {
-                    "option": "Email Workflows"
-                  },
-                  {
-                    "option": "Custom Integration"
-                  }
-                ]
-              },
-              "requiredField": true
+              "fieldLabel": "Name"
             }
           ]
         },
-        "responseMode": "onReceived",
-        "options": {
-          "buttonLabel": "Send inquiry",
-          "path": "day-01-demo-form",
-          "respondWithOptions": {
-            "values": {
-              "respondWith": "text",
-              "formSubmittedText": "Thanks! Your demo inquiry has been received."
-            }
-          },
-          "useWorkflowTimezone": true
-        }
+        "options": {}
       },
-      "id": "d1a00001-0001-4000-8000-000000000004",
-      "name": "Demo inquiry form",
       "type": "n8n-nodes-base.formTrigger",
       "typeVersion": 2.8,
       "position": [
-        144,
-        160
+        -304,
+        -48
       ],
-      "webhookId": "d1b00001-0001-4000-8000-000000000004"
+      "id": "02de4059-0c78-4072-a507-1f80db231580",
+      "name": "On form submission",
+      "webhookId": "2efb7fc0-8fc3-4873-809e-2194c45ed39a"
     },
     {
       "parameters": {
-        "authentication": "none",
         "formTitle": "Workshop Inquiry Form",
         "formDescription": "Have a question about our upcoming workshop? Share your details below.",
         "formFields": {
@@ -143,21 +96,20 @@
             {
               "fieldLabel": "Name",
               "fieldName": "name",
-              "fieldType": "text",
               "placeholder": "e.g. Priya Nair",
               "requiredField": true
             },
             {
               "fieldLabel": "Email",
-              "fieldName": "email",
               "fieldType": "email",
+              "fieldName": "email",
               "placeholder": "e.g. priya.nair@example.com",
               "requiredField": true
             },
             {
               "fieldLabel": "Topic",
-              "fieldName": "topic",
               "fieldType": "dropdown",
+              "fieldName": "topic",
               "fieldOptions": {
                 "values": [
                   {
@@ -178,33 +130,29 @@
             }
           ]
         },
-        "responseMode": "onReceived",
         "options": {
           "buttonLabel": "Send inquiry",
           "path": "day-01-inquiry-form",
           "respondWithOptions": {
             "values": {
-              "respondWith": "text",
               "formSubmittedText": "Thanks! We have logged your inquiry and will reply soon."
             }
           },
-          "useWorkflowTimezone": true
+          "useWorkflowTimezone": false
         }
       },
-      "id": "d1a00001-0001-4000-8000-000000000005",
+      "id": "445f3d97-3207-4184-aa3e-17686d099694",
       "name": "Capture inquiry form",
       "type": "n8n-nodes-base.formTrigger",
       "typeVersion": 2.8,
       "position": [
-        544,
-        160
+        128,
+        -32
       ],
-      "webhookId": "d1b00001-0001-4000-8000-000000000005"
+      "webhookId": "1197a8b5-e3ce-4524-b507-47d4971b3ac0"
     },
     {
       "parameters": {
-        "authentication": "oAuth2",
-        "resource": "sheet",
         "operation": "append",
         "documentId": {
           "__rl": true,
@@ -219,11 +167,11 @@
         "columns": {
           "mappingMode": "defineBelow",
           "value": {
-            "Name": "={{ $('Capture inquiry form').item.json.name }}",
-            "Email": "={{ $('Capture inquiry form').item.json.email }}",
-            "Topic": "={{ $('Capture inquiry form').item.json.topic }}",
-            "Submitted At": "={{ $('Capture inquiry form').item.json.submittedAt }}"
+            "Name": "={{ $json.name }}",
+            "Email": "={{ $json.email }}",
+            "Topic": "={{ $json.topic }}"
           },
+          "matchingColumns": [],
           "schema": [
             {
               "id": "Name",
@@ -232,7 +180,8 @@
               "defaultMatch": false,
               "display": true,
               "type": "string",
-              "canBeUsedToMatch": false
+              "canBeUsedToMatch": true,
+              "removed": false
             },
             {
               "id": "Email",
@@ -241,7 +190,8 @@
               "defaultMatch": false,
               "display": true,
               "type": "string",
-              "canBeUsedToMatch": true
+              "canBeUsedToMatch": true,
+              "removed": false
             },
             {
               "id": "Topic",
@@ -250,60 +200,28 @@
               "defaultMatch": false,
               "display": true,
               "type": "string",
-              "canBeUsedToMatch": false
-            },
-            {
-              "id": "Submitted At",
-              "displayName": "Submitted At",
-              "required": false,
-              "defaultMatch": false,
-              "display": true,
-              "type": "string",
-              "canBeUsedToMatch": false
+              "canBeUsedToMatch": true,
+              "removed": false
             }
-          ]
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
         },
-        "options": {
-          "cellFormat": "USER_ENTERED"
-        }
+        "options": {}
       },
-      "id": "d1a00001-0001-4000-8000-000000000006",
+      "id": "c90c6078-6ad5-445c-a360-6500436193d6",
       "name": "Save inquiry to sheet",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.7,
       "position": [
-        864,
-        160
+        448,
+        -32
       ],
       "retryOnFail": true,
       "maxTries": 3,
       "waitBetweenTries": 5000
     }
   ],
-  "pinData": {
-    "Demo inquiry form": [
-      {
-        "json": {
-          "name": "Aarav Sharma",
-          "email": "aarav.sharma@example.com",
-          "topic": "Google Sheets Automation",
-          "submittedAt": "2026-12-26T11:15:00.000+05:30",
-          "formMode": "test"
-        }
-      }
-    ],
-    "Capture inquiry form": [
-      {
-        "json": {
-          "name": "Priya Nair",
-          "email": "priya.nair@example.com",
-          "topic": "Email Workflows",
-          "submittedAt": "2026-12-26T11:20:00.000+05:30",
-          "formMode": "test"
-        }
-      }
-    ]
-  },
   "connections": {
     "Capture inquiry form": {
       "main": [
@@ -320,10 +238,7 @@
   "active": false,
   "settings": {
     "executionOrder": "v1",
-    "timezone": "Asia/Kolkata"
-  },
-  "meta": {
-    "templateCredsSetupCompleted": false
+    "binaryMode": "separate"
   },
   "tags": []
 }
